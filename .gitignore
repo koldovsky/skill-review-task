@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+nul
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
