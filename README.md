@@ -1,6 +1,6 @@
 # review-task
 
-A Cursor skill for **independent, unbiased review** of completed work — code, PRs, diffs, files, whole projects, specs, or configs — using a clean-context subagent so the implementing agent's bias never leaks into the verdict.
+An agent skill for **independent, unbiased review** of completed work — code, PRs, diffs, files, whole projects, specs, or configs — using a clean-context subagent so the implementing agent's bias never leaks into the verdict.
 
 ## Why
 
